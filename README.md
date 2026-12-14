@@ -1,4 +1,5 @@
 # Design-pattern
 
-- Factory Method [x]
+- Factory [x]
+- Builder [x]
 - Prototype [x]
